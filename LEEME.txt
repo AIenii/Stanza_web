@@ -1,0 +1,14 @@
+STANZA III - showroom web
+
+Esta carpeta es para internet. Con doble clic NO abre: para verla en tu
+computadora usa Stanza_doble_clic.zip.
+
+SUBIR A GITHUB
+Sube TODO el contenido de esta carpeta (index.html y las carpetas giro, apto2, img y fonts)
+a la raíz del repositorio. No cambies los nombres.
+Si ya habías subido una versión anterior, borra primero las carpetas viejas (int y apto ya no se usan).
+
+CAMBIAR EL RECORRIDO INTERIOR
+Los videos están en la carpeta apto2: uno por ambiente (cocina.mp4), su regreso
+(cocina_r.mp4) y su versión para teléfono (m_cocina.mp4). Los textos y las etiquetas
+están en index.html, en la lista CUARTOS.
